@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BunBabe 🧶 – Handmade Crochet Cuties</title>
+  <meta name="description"
+    content="BunBabe – Handmade crochet cuties made with love. Discover adorable plushies, keychains, and yarn flowers." />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .hero {
+      min-height: 80vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: radial-gradient(ellipse at 60% 40%, #ffe4ea 0%, var(--cream) 70%);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before,
+    .hero::after {
+      content: '';
+      position: absolute;
+      border-radius: 50%;
+      opacity: 0.25;
+    }
+
+    .hero::before {
+      width: 420px;
+      height: 420px;
+      background: var(--pink);
+      top: -100px;
+      right: -100px;
+      animation: float 8s ease-in-out infinite;
+    }
+
+    .hero::after {
+      width: 280px;
+      height: 280px;
+      background: var(--pink-dark);
+      bottom: -80px;
+      left: -60px;
+      animation: float 10s ease-in-out infinite reverse;
+    }
+
+    @keyframes float {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-20px);
+      }
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      padding: 2rem;
+    }
+
+    .hero h1 {
+      margin-bottom: 0.6rem;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1rem, 2.5vw, 1.3rem);
+      color: var(--text-light);
+      font-weight: 700;
+      margin-bottom: 2rem;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-bottom: 2.2rem;
+    }
+
+    .badge {
+      background: var(--white);
+      border: 2px solid var(--pink-light);
+      color: var(--text-light);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 0.35rem 0.9rem;
+      border-radius: 50px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 1.2rem;
+      padding: 3rem 1.5rem;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .feature-card {
+      background: var(--white);
+      border: 2px solid var(--pink-light);
+      border-radius: var(--radius);
+      padding: 1.6rem 1.2rem;
+      text-align: center;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-4px);
+    }
+
+    .feature-icon {
+      font-size: 2.2rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .feature-card h3 {
+      margin-bottom: 0.3rem;
+    }
+
+    .feature-card p {
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <a href="index.html" class="nav-logo">
+      <img src="logo.png" alt="BunBabe Logo">
+      BunBabe
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a class="nav-cart" onclick="toggleCart()">
+      🛒 <span class="cart-badge">0</span>
+    </a>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>BunBabe 🧶</h1>
+        <p class="hero-subtitle">Handmade Crochet Cuties Made With Love 💗</p>
+        <div class="badge-row">
+          <span class="badge">🐰 Plushies</span>
+          <span class="badge">🍓 Keychains</span>
+          <span class="badge">🌼 Flowers</span>
+          <span class="badge">✨ Made to Order</span>
+        </div>
+        <a href="shop.html" class="btn">Shop Now 🛍️</a>
+      </div>
+    </section>
+
+    <section>
+      <div class="features">
+        <div class="feature-card">
+          <div class="feature-icon">🧶</div>
+          <h3>Handmade</h3>
+          <p>Every piece is lovingly crocheted by hand, one stitch at a time.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💌</div>
+          <h3>Made With Love</h3>
+          <p>Each item comes wrapped with extra care just for you.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎀</div>
+          <h3>Perfect Gifts</h3>
+          <p>Adorable keepsakes for any occasion or just because!</p>
+        </div>
+      </div>
+    </section>
+    <!-- ── Reviews ── -->
+    <section style="background: var(--white); padding: 4rem 1.5rem;">
+      <div class="container text-center">
+        <h2>Wall of Love ❤️</h2>
+        <p>What our happy customers are saying about their BunBabe cuties!</p>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"The softest bunny I've ever owned! You can really feel the love in every stitch. It
+              arrived beautifully wrapped too!"</p>
+            <span class="review-author">— Sarah L.</span>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"I bought the strawberry keychain for my backpack and I get compliments everywhere.
+              It's so tiny and precious!"</p>
+            <span class="review-author">— James K.</span>
+          </div>
+          <div class="review-card">
+            <div class="review-stars">★★★★★</div>
+            <p class="review-text">"The flower bouquet I ordered for my mom's birthday was a hit. She loves that they
+              will never wilt!"</p>
+            <span class="review-author">— Amara O.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 BunBabe.</span> All rights reserved. Made with 💗
+  </footer>
+
+  <script src="cart.js"></script>
+
+  <!-- ── Cart Drawer ── -->
+  <div id="cartOverlay" class="cart-overlay" onclick="closeCart()"></div>
+  <div id="cartDrawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>Your Cart 🛍️</h3>
+      <span class="cart-close" onclick="closeCart()">&times;</span>
+    </div>
+    <div id="cartItems" class="cart-items">
+      <!-- Items injected by JS -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-summary">
+        <span>Total:</span>
+        <span id="cartTotal">GH₵ 0</span>
+      </div>
+      <button class="btn cart-checkout-btn" onclick="checkout()">Checkout via WhatsApp/Email</button>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast"
+    style="display:none; position:fixed; bottom:20px; right:20px; background:var(--pink-dark); color:white; padding:15px 25px; border-radius:12px; font-weight:700; z-index:2000; box-shadow:0 4px 12px rgba(0,0,0,0.15);">
+  </div>
+</body>
+
+</html>
